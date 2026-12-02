@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/0136-single-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [1202-smallest-string-with-swaps](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/1254-number-of-closed-islands) |
 | [1357-apply-discount-every-n-orders](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/1357-apply-discount-every-n-orders) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/0088-merge-sorted-array) |
+| [1202-smallest-string-with-swaps](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2747-count-zero-request-servers](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/2747-count-zero-request-servers) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
@@ -59,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0100-same-tree](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/0101-symmetric-tree) |
+| [1202-smallest-string-with-swaps](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/1254-number-of-closed-islands) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Breadth-First Search
@@ -66,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0100-same-tree](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/0101-symmetric-tree) |
+| [1202-smallest-string-with-swaps](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/1254-number-of-closed-islands) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Binary Tree
@@ -105,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/0049-group-anagrams) |
 | [0387-first-unique-character-in-a-string](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/0387-first-unique-character-in-a-string) |
+| [1202-smallest-string-with-swaps](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/1357-apply-discount-every-n-orders) |
 | [2747-count-zero-request-servers](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/2747-count-zero-request-servers) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -119,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0093-restore-ip-addresses](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/0093-restore-ip-addresses) |
 | [0387-first-unique-character-in-a-string](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/0387-first-unique-character-in-a-string) |
 | [1021-remove-outermost-parentheses](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/1021-remove-outermost-parentheses) |
+| [1202-smallest-string-with-swaps](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -232,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/1254-number-of-closed-islands) |
 | [2076-process-restricted-friend-requests](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/2076-process-restricted-friend-requests) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
