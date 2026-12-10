@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1357-apply-discount-every-n-orders](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/1357-apply-discount-every-n-orders) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2256-minimum-average-difference](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/2747-count-zero-request-servers) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -113,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/0387-first-unique-character-in-a-string) |
 | [1202-smallest-string-with-swaps](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/1357-apply-discount-every-n-orders) |
+| [2295-replace-elements-in-an-array](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/2747-count-zero-request-servers) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -243,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/0059-spiral-matrix-ii) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Union-Find
