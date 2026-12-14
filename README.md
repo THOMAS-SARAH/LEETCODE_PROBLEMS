@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/1254-number-of-closed-islands) |
 | [1357-apply-discount-every-n-orders](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/1357-apply-discount-every-n-orders) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2256-minimum-average-difference](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/2295-replace-elements-in-an-array) |
@@ -176,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/0064-minimum-path-sum) |
 | [0074-search-a-2d-matrix](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/0074-search-a-2d-matrix) |
 | [1254-number-of-closed-islands](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/1254-number-of-closed-islands) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Dynamic Programming
 |  |
@@ -185,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0072-edit-distance](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/0072-edit-distance) |
 | [0096-unique-binary-search-trees](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/0096-unique-binary-search-trees) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/THOMAS-SARAH/LEETCODE_PROBLEMS/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Greedy
